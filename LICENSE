@@ -1,47 +1,197 @@
-版权所有 (c) 2026 HiBer2007。保留所有权利。
-Copyright (c) 2026 HiBer2007. All Rights Reserved.
+OH IT'S HiBer'S SHIT - DON'T USE MY FUCKING CODE (OIHS-DUMFC)
+Version 1.1 — 16 December 2026
+A Derivative Protocol of OIHS Version 1.1
 
-本软件及其相关文档（以下简称"本软件"）的著作权归版权持有人所有，
-受中华人民共和国著作权法及适用的国际著作权条约保护。
+Copyright (C) 2026 HiBer2007 <https://github.com/HiBer2007>
+All rights reserved.
 
-未经版权持有人事先书面许可，任何人不得：
-  1. 复制、发行、公开传播本软件的全部或任何部分；
-  2. 修改、翻译、演绎或以本软件为基础创作衍生作品；
-  3. 反向工程、反编译或反汇编本软件（适用法律强制允许的情形除外）；
-  4. 再许可、出租、出借、出售或以其他方式将本软件提供给第三方；
-  5. 移除或更改本软件中的任何著作权声明、商标或其他权利标识。
+PREAMBLE
 
-本软件按"现状"提供，不附带任何明示或默示的保证，包括但不限于
-对适销性、特定用途适用性及不侵权的保证。在任何情况下，
-版权持有人均不对因本软件或本软件的使用或其他交易而产生的
-任何索赔、损害或其他责任承担责任，无论是在合同诉讼、侵权行为
-还是其他方面。
+This protocol is a Derivative Protocol of the OH IT'S HiBer'S SHIT Private
+License (OIHS) Version 1.1. It incorporates OIHS by reference. Capitalized
+terms not defined in this protocol have the meanings given in OIHS. This
+protocol governs only Code that the Owner has expressly designated as
+OIHS-DUMFC (the "DUMFC Code"). In the event of a conflict between this
+protocol and OIHS, this protocol controls with respect to the DUMFC Code.
 
-如需授权，请联系版权持有人。
+Merely viewing or browsing the DUMFC Code does not, by itself, constitute
+acceptance of this protocol. When You engage in actual use of the DUMFC
+Code — including copying beyond what viewing strictly requires, modifying,
+distributing, or running a Binary Distribution File — You accept OIHS and
+this protocol as applied to the DUMFC Code.
 
----
+1. RELATIONSHIP TO OIHS
 
-Copyright (c) 2026 HiBer2007. All Rights Reserved.
+1.1 OIHS Incorporated. This protocol is issued under, and incorporates, OIHS
+Version 1.1. The definitions, acceptance rules, ownership rules, and
+termination provisions of OIHS apply to this protocol, except as expressly
+modified below.
 
-The copyright in this software and its associated documentation
-(hereinafter "the Software") is owned by the copyright holder and is
-protected by the copyright laws of the People's Republic of China and
-applicable international copyright treaties.
+1.2 Express Designation Required. This protocol applies only to Code that
+the Owner has expressly designated as OIHS-DUMFC by a prominent notice in or
+near the files — for example, a file-header notice, a scope manifest (such
+as LICENSE-SCOPE.md), or a statement in the root of the repository. Code and
+other material not expressly designated as OIHS-DUMFC is governed by OIHS
+and is not subject to this protocol. A change in designation takes effect
+only for versions of the Work published after the change. Documentation,
+Data, and other Work associated with the DUMFC Code remain governed by OIHS.
 
-No part of the Software may be reproduced, distributed, publicly
-communicated, modified, translated, adapted, used to create derivative
-works, reverse engineered, decompiled, disassembled, sublicensed,
-rented, leased, sold, or otherwise made available to any third party
-without the prior written permission of the copyright holder, except
-to the extent such restrictions are expressly prohibited by applicable
-law.
+1.3 Conflict. If this protocol conflicts with OIHS, this protocol controls
+with respect to the DUMFC Code. Every other provision of OIHS remains in
+effect.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
-OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
-IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES
-OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
-ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
-OTHER DEALINGS IN THE SOFTWARE.
+1.4 No Source Use Under Any UAL. Except for the review access permitted by
+OIHS Section 2.3 as implemented by Section 2.1, the use of Binary
+Distribution Files permitted by Section 2.5, and the contribution rights
+permitted by Section 2.8, the DUMFC Code may not be used by any person.
+A UAL grants no right to use the DUMFC Code as source code or to
+incorporate it, in whole or in part, into any product, service, or
+Derivative Work. This Section does not prevent the Owner from granting
+broader rights to a specific Licensee by a separate written license that
+expressly supersedes this protocol.
 
-For licensing inquiries, please contact the copyright holder.
+1.5 Other Work. Documentation and Data associated with the DUMFC Code
+continue to be governed by OIHS and any applicable UAL. No provision of
+this protocol grants any right to use, copy, modify, or distribute such
+Documentation or Data, except as provided in Section 2.8.
+
+2. CODE RESTRICTIONS
+
+2.1 Review and Reference Only. You may read, view, review, and reference the
+DUMFC Code, without accepting this protocol, solely in order to (a)
+understand it, and (b) evaluate whether to use Binary Distribution Files.
+This Section grants no license to use the DUMFC Code in any product,
+service, or Derivative Work, and no license to copy it beyond what is
+strictly necessary for such review.
+
+2.2 No Citation. You must not quote, excerpt, cite, reproduce, or otherwise
+refer to the DUMFC Code, or any part of it, in any work — public or
+internal — including any document, article, presentation, comment,
+dataset, or software, except as expressly provided in Section 2.8. You must
+not identify the DUMFC Code in any work by file name, code line, function
+name, or excerpt, except as provided in Section 2.8. This Section replaces
+OIHS Section 3.3 with respect to the DUMFC Code, and the attribution
+requirement of that Section does not apply to the DUMFC Code. This Section
+does not prohibit referring to the project as a whole, or linking to its
+repository or its official distribution channels, provided that no part of
+the DUMFC Code is quoted, excerpted, or reproduced. Nothing in this Section
+limits any use that applicable law permits notwithstanding this Section.
+
+2.3 No Modification or Derivative Works. You must not modify, adapt,
+translate, or otherwise create any Derivative Work of the DUMFC Code, and
+you must not copy it except as strictly necessary for the review access
+permitted by Section 2.1 or the contribution rights permitted by Section
+2.8. OIHS Sections 3.5 and 5.2 are suspended with respect to the DUMFC
+Code, except as provided in Sections 2.8 and 3.3 for Contributions.
+
+2.4 No Redistribution. You must not Redistribute the DUMFC Code. OIHS
+Section 3.2 applies to the DUMFC Code.
+
+2.5 Binary Distribution Files. "Binary Distribution File" has the meaning
+given in OIHS Section 1.20.
+
+(a) Non-Commercial Use Without UAL. Notwithstanding OIHS Sections 2.1, 2.4,
+3.1, and 3.4, You may use, run, install, and deploy Binary Distribution
+Files without obtaining a UAL, for Non-Commercial Use only, subject to the
+restrictions in this Section. Running, installing, or deploying a Binary
+Distribution File is an act of actual use and constitutes acceptance under
+OIHS Section 2.2(b).
+
+(b) Commercial Use Requires a UAL. Commercial Use of a Binary Distribution
+File — including integrating it into, or providing functionality to third
+parties through, a product or service that is sold, licensed, or otherwise
+monetized (including software-as-a-service) — is permitted only under a
+UAL that expressly permits it.
+
+(c) No Redistribution or Modification. This Section grants no right to
+Redistribute a Binary Distribution File, to modify it, or to decompile,
+disassemble, or otherwise extract the DUMFC Code from it, except to the
+extent that applicable law expressly permits notwithstanding this Section.
+For the avoidance of doubt, delivering a Binary Distribution File to any
+third party is Redistribution, except as permitted by a UAL, and deploying
+it on Your own servers, cloud instances, or container platforms for
+Non-Commercial Use is not Redistribution.
+
+2.6 Patent License for Binary Use. To the extent that the Owner owns or
+controls patent rights that are necessarily infringed by using a Binary
+Distribution File as distributed by the Owner, the Owner grants You a
+non-exclusive, worldwide, royalty-free patent license to use and run that
+Binary Distribution File as distributed, for the Non-Commercial Use
+permitted by Section 2.5. This patent license does not cover any
+modification of the Binary Distribution File, any extraction of the DUMFC
+Code from it, or any combination with other software or technology. If You,
+or an entity controlling or controlled by You, initiates patent litigation
+against the Owner alleging that the DUMFC Code or a Binary Distribution
+File, as distributed by the Owner, infringes a patent, this patent license
+terminates immediately. This Section does not apply to a counterclaim
+responding to a claim initiated against You, to participation in litigation
+that You did not initiate (including participation compelled by law or by
+legal process), or to patent disputes unrelated to the DUMFC Code.
+
+2.7 No Additional Rights. No license or other right is granted to You beyond
+the review access, the Binary Distribution File use, and the contribution
+rights expressly described in this protocol. All rights not expressly
+granted are reserved by the Owner.
+
+2.8 Contribution Exception.
+
+(a) Contribution Forks. You may maintain a Permitted Fork solely to prepare
+and submit Contributions to the project under the OIHS-CLA, and within such
+a Fork You may copy and modify the DUMFC Code and associated Data to the
+extent necessary for that purpose.
+
+(b) Necessary References. You may quote, excerpt, and identify the DUMFC
+Code and associated Data to the minimum extent necessary for: (i) pull
+requests, merge requests, diffs, and patches submitted to the project;
+(ii) participation in the project's code review; (iii) issue reports and
+bug reports for the project; (iv) security vulnerability reports and
+responsible disclosure to the Owner; and (v) communications required to
+administer the project or to perform a UAL.
+
+(c) Limits. The permissions in this Section are limited to the purposes
+stated in it. They do not authorize: (i) any use of the DUMFC Code or Data
+in any other project, product, or service; (ii) any Derivative Work of the
+DUMFC Code outside the contribution workflow; (iii) any distribution beyond
+the hosting platform's contribution mechanisms and the Owner's designated
+channels; or (iv) any Commercial Use. Data modified or used under this
+Section may not be used to produce derivative projects or for any purpose
+outside this Section.
+
+(d) Termination of the exception. If You use the permissions of this
+Section outside their stated purposes, the exception terminates
+immediately for You, in addition to any other remedy under OIHS Section 6.3.
+
+3. OTHER TERMS
+
+3.1 OIHS Terms. Except as expressly modified by this protocol, every other
+provision of OIHS applies to the DUMFC Code and the associated Work,
+including the acceptance rule in OIHS Section 2.2, the ownership rules in
+OIHS Section 5.2 (subject to Section 2.3 above), the review obligation in
+OIHS Section 5.4, the support provision in OIHS Section 6.11, and the
+termination provisions in OIHS Section 6.3.
+
+3.2 Attribution for Documentation and Data. OIHS Section 4.4 applies to
+Documentation and Data. No attribution or citation of the DUMFC Code is
+permitted, or required, under Section 2.2.
+
+3.3 Contributions. A Contribution of DUMFC Code is subject to this protocol
+and to the OIHS-CLA. No Contribution may be submitted or accepted unless
+the Contributor has accepted the OIHS-CLA. Nothing in this protocol
+authorizes the Repository Owner or any other person to accept or merge a
+Contribution that purports to grant rights in the DUMFC Code beyond those
+stated in this protocol. The ownership and licensing of Contributions are
+governed by the OIHS-CLA.
+
+3.4 Termination. OIHS Section 6.3 applies to this protocol. Any violation
+of Sections 2.2, 2.3, 2.4, or 2.5 of this protocol is a material and
+incurable breach for purposes of OIHS Section 6.3(b), and all rights
+granted to You under OIHS and this protocol — including the rights granted
+by Sections 2.1, 2.5, 2.6, and 2.8 — terminate immediately.
+
+3.5 Language. This protocol is executed in English and Chinese. The English
+text (OH IT'S HiBer'S SHIT - DON'T USE MY FUCKING CODE.TXT) is the official
+text and prevails over the Chinese translation (OH IT'S HiBer'S SHIT - DON'T
+USE MY FUCKING CODE.CN.TXT) in the event of any conflict or inconsistency.
+The Chinese translation is provided for convenience only.
+
+END OF TERMS

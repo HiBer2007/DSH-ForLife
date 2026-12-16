@@ -153,6 +153,11 @@ tests/             # 可移植性与安全边界
 
 ## 许可证
 
-**保留所有权利（All Rights Reserved）** —— 见 [`LICENSE`](LICENSE)。
+本仓库的代码（Code）采用 **OH IT'S HiBer'S SHIT - DON'T USE MY FUCKING CODE（OIHS-DUMFC）版本 1.1**，它是 OIHS 1.1 的衍生协议。全部代码经明确指定受 OIHS-DUMFC 管辖，指定见 [LICENSE-SCOPE.md](LICENSE-SCOPE.md)；文档与数据仍受 OIHS 1.1 管辖（OIHS 文本见 https://github.com/HiBer2007/OIHS）。
 
-未经版权持有人事先书面许可，不得复制、修改、分发或以其他方式使用本软件。
+OIHS-DUMFC 是私有许可，不向公众授予使用许可。代码仅可审阅、参考；不得引用、摘录、复制、修改或用于其他作品，但为向项目贡献的例外（DUMFC 2.8）除外。官方发布的二进制发行文件可无需 UAL 用于非商业用途；任何商业使用须取得明确允许的 UAL。
+
+- 英文正式文本：[LICENSE](LICENSE)
+- 中文译本：[LICENSE.CN](LICENSE.CN)
+
+SPDX-License-Identifier: LicenseRef-OIHS-DUMFC-1.1
