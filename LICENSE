@@ -1,17 +1,18 @@
 OH IT'S HiBer'S SHIT - DON'T USE MY FUCKING CODE (OIHS-DUMFC)
-Version 1.2 — 16 December 2026
-A Derivative Protocol of OIHS Version 1.2
+Version 1.3 — 19 December 2026
+A Limited Open-Source Derivative Protocol of OIHS Version 1.3
 
 Copyright (C) 2026 HiBer2007 <https://github.com/HiBer2007>
 All rights reserved.
 
 PREAMBLE
 
-This protocol is a Derivative Protocol of the OH IT'S HiBer'S SHIT Private
-License (OIHS) Version 1.2. It incorporates OIHS by reference. Capitalized
-terms not defined in this protocol have the meanings given in OIHS. This
-protocol governs only Code that the Owner has expressly designated as
-OIHS-DUMFC (the "DUMFC Code"). In the event of a conflict between this
+This protocol is a limited open-source Derivative Protocol of the OH IT'S
+HiBer'S SHIT Limited Open-Source License (OIHS) Version 1.3. It incorporates
+OIHS by reference and grants only the limited rights expressly stated in it.
+Capitalized terms not defined in this protocol have the meanings given in
+OIHS. This protocol governs only Code that the Owner has expressly designated
+as OIHS-DUMFC (the "DUMFC Code"). In the event of a conflict between this
 protocol and OIHS, this protocol controls with respect to the DUMFC Code.
 
 Merely viewing or browsing the DUMFC Code does not, by itself, constitute
@@ -23,7 +24,7 @@ this protocol as applied to the DUMFC Code.
 1. RELATIONSHIP TO OIHS
 
 1.1 OIHS Incorporated. This protocol is issued under, and incorporates, OIHS
-Version 1.2. The definitions, acceptance rules, ownership rules, and
+Version 1.3. The definitions, acceptance rules, ownership rules, and
 termination provisions of OIHS apply to this protocol, except as expressly
 modified below.
 

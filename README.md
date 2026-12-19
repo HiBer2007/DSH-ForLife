@@ -153,11 +153,11 @@ tests/             # 可移植性与安全边界
 
 ## 许可证
 
-本仓库的代码（Code）采用 **OH IT'S HiBer'S SHIT - DON'T USE MY FUCKING CODE（OIHS-DUMFC）版本 1.2**，它是 OIHS 1.2 的衍生协议。全部代码经明确指定受 OIHS-DUMFC 管辖，指定见 [LICENSE-SCOPE.md](LICENSE-SCOPE.md)；文档与数据仍受 OIHS 1.2 管辖（OIHS 文本见 https://github.com/HiBer2007/OIHS）。
+本仓库的代码（Code）采用 **OH IT'S HiBer'S SHIT - DON'T USE MY FUCKING CODE（OIHS-DUMFC）版本 1.3**，它是 OIHS 1.3 的有限开源衍生协议。全部代码经明确指定受 OIHS-DUMFC 管辖，指定见 [LICENSE-SCOPE.md](LICENSE-SCOPE.md)；文档与数据仍受 OIHS 1.3 管辖（OIHS 文本见 https://github.com/HiBer2007/OIHS）。
 
-OIHS-DUMFC 是私有许可，不向公众授予使用许可。代码仅可审阅、参考；不得引用、摘录、复制、修改或用于其他作品，但为向项目贡献的例外（DUMFC 2.8）除外。官方发布的二进制发行文件可无需 UAL 用于非商业用途；任何商业使用须取得明确允许的 UAL。
+OIHS-DUMFC 是有限开源许可证，但其对源代码的授权比 OIHS 更窄：代码仅可审阅、参考；不得引用、摘录、复制、修改或用于其他作品，但为向项目贡献的例外（DUMFC 2.8）除外。官方发布的二进制发行文件可无需 UAL 用于非商业用途；任何商业使用须取得明确允许的 UAL。
 
 - 英文正式文本：[LICENSE](LICENSE)
 - 中文译本：[LICENSE.CN](LICENSE.CN)
 
-SPDX-License-Identifier: LicenseRef-OIHS-DUMFC-1.2
+SPDX-License-Identifier: LicenseRef-OIHS-DUMFC-1.3
